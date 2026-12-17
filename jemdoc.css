@@ -2,14 +2,17 @@
 #main_info_container {
     position: relative;
     margin-left: 265px;
-    width: 665px;
     padding-left: 15px;
     /* font-size: 14px; */
     padding-top: 10px;
 }
 
+#main_info_container h1 {
+    max-width: 450px;
+}
+
 #header_container {
-    height: 220px;
+    min-height: 220px;
     margin-left: 0px;
     margin-right: 0px;
     margin-top: 20px;
@@ -47,7 +50,6 @@
 }
 
 .pages_post_descr {
-    width: 650px;
     border-top: 0px;
     border-bottom: 0px;
     padding: 5px 0 5px 0;
@@ -436,12 +438,6 @@ table.imgtable, table.imgtable td {
     text-align: left;
 }
 
-@media screen and (max-device-width:960px) {
-	table {
-		font-size: 32px;
-	}
-}
-
 /* Venue：更黑，但不是粗体 */
 .venue { font-weight: 500; color: #000; }   /* 可改成 600 看效果 */
 a.venue { color: #000 !important; text-decoration: none; }
@@ -603,6 +599,21 @@ ul.xp-list { list-style: none; margin: 12px 0; padding-left: 0; }
   line-height: 1.5;
 }
 
+.publication-note {
+  display: inline-block;
+  color: #555;
+  font-size: 0.75em;
+  font-weight: normal;
+}
+
+.publication-list > li > p {
+  line-height: 1.45;
+}
+
+.publication-list > li > p > a:first-child {
+  font-weight: bold;
+}
+
 /* Experience table with aligned logos */
 #tbExperience {
   border: none;
@@ -659,7 +670,7 @@ ul.xp-list { list-style: none; margin: 12px 0; padding-left: 0; }
   }
 
   #header_container {
-    height: auto;
+    min-height: 0;
     text-align: center;
     margin-top: 10px;
   }
@@ -683,17 +694,24 @@ ul.xp-list { list-style: none; margin: 12px 0; padding-left: 0; }
   }
 
   #main_info_container h1 {
-    width: auto !important;
+    max-width: none;
     font-size: 1.8em;
     margin-bottom: 8px;
   }
 
-  .pages_post_descr {
-    width: 100%;
-  }
-
   .pages_post_descr_main p {
     margin: 6px 0;
+  }
+
+  .profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.2em 0.7em;
+  }
+
+  .profile-links > span {
+    display: none;
   }
 
   /* GitHub corner slightly smaller on mobile */
